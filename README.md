@@ -10,7 +10,7 @@
 
 ### 📄 기술 문서 PDF
 
-[escaperoom기술문서.pdf](https://github.com/user-attachments/files/34607071/escaperoom.pdf)
+[EscapeRoom 기술 문서.pdf](https://github.com/user-attachments/files/36526526/EscapeRoom.pdf)
 
 ## 🎮 Game
 
